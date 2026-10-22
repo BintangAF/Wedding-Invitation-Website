@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Cormorant";
+  font-style: normal;
+  src: url("./fonts/cormorant/variable/cormorant-latin-wght-normal.woff2")
+    format("woff2");
+}
+
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  src: url("./fonts/geist/variable/geist-latin-wght-normal.woff2")
+    format("woff2");
+}
+
+@theme {
+  --font-heading: "Cormorant";
+  --font-paragraph: "Geist";
+  --color-violet: #c92a2a;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #eceff4;
+}
